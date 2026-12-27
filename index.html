@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<h1>{{ site.description }}</h1>
+{% if site.posts.size == 0 %}<p>Chưa có bài nào. Thêm file vào thư mục _posts.</p>{% endif %}
+{% for cat in site.categories %}
+<h2>{{ cat[0] }}</h2>
+<ul>
+{% for post in cat[1] %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="meta">{{ post.date | date: "%d/%m/%Y" }}</span></li>
+{% endfor %}</ul>
+{% endfor %}

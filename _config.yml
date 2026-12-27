@@ -1,0 +1,12 @@
+title: "Sổ tay kiến thức"
+description: "Ghi lại điều đã học, theo cách mình hiểu."
+author: "Tên của bạn"
+lang: vi
+url: ""        # https://<username>.github.io
+baseurl: ""    # để trống nếu repo tên <username>.github.io
+timezone: Asia/Ho_Chi_Minh
+permalink: /:title/
+exclude: [README.md, _templates, Gemfile, Gemfile.lock, vendor]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
